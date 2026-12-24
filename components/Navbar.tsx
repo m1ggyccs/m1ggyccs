@@ -18,7 +18,7 @@ export default function Navbar() {
   const pendingNavTimeoutRef = useRef<number | null>(null);
 
   useEffect(() => {
-    const sectionIds = ["about", "experience", "education", "projects", "skills", "contact"] as const;
+    const sectionIds = ["about", "projects", "experience", "skills", "education", "contact"] as const;
     const navOffset = 140;
     const sections = sectionIds
       .map((id) => ({ id, el: document.getElementById(id) }))
@@ -152,10 +152,10 @@ export default function Navbar() {
 
   const navLinks: NavLink[] = [
     { name: "About", href: "#about", id: "about" },
-    { name: "Experience", href: "#experience", id: "experience" },
-    { name: "Education", href: "#education", id: "education" },
     { name: "Projects", href: "#projects", id: "projects" },
+    { name: "Experience", href: "#experience", id: "experience" },
     { name: "Skills", href: "#skills", id: "skills" },
+    { name: "Education", href: "#education", id: "education" },
     { name: "Contact", href: "#contact", id: "contact" },
   ];
 

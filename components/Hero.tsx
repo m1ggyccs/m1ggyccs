@@ -25,7 +25,7 @@ export default function Hero() {
       <div className="pointer-events-none absolute inset-y-0 right-0 hidden w-[58%] bg-[radial-gradient(ellipse_at_65%_42%,rgba(239,68,68,0.16),transparent_38%),linear-gradient(90deg,#0f172a_0%,transparent_42%,rgba(15,23,42,0.18)_100%)] lg:block" />
 
       <motion.div initial={false} animate="visible" variants={fadeInUp} className="relative z-20 max-w-3xl">
-        <p className="mb-6 font-mono text-sm uppercase tracking-[0.28em] text-teal-300/80">Technical Consultant / Software Engineer</p>
+        <p className="mb-6 font-mono text-sm uppercase tracking-[0.28em] text-teal-300/80">Software Engineer / Full-Stack &amp; Integrations</p>
         <div className="relative">
           <p aria-hidden="true" className="pointer-events-none absolute -left-1 top-8 z-0 select-none font-mono text-[clamp(3.5rem,6vw,7rem)] font-black uppercase leading-[0.88] tracking-[-0.08em] text-slate-800/70">
             <span className="block whitespace-nowrap">Andrei Miguel</span>
@@ -38,7 +38,7 @@ export default function Hero() {
         <div className="mt-10 min-h-12 max-w-xl font-mono text-xl font-medium leading-relaxed text-slate-400 md:text-2xl">
           A{' '}
           <TypeAnimation
-            sequence={['Technical Consultant', 2000, 'Software Engineer', 2000, 'ERP & Systems-Focused Engineer', 2000]}
+            sequence={['Software Engineer', 2000, 'Full-Stack Developer', 2000, 'Integration Developer', 2000]}
             wrapper="span" speed={50} className="inline text-teal-400 font-bold" repeat={Infinity}
           />
         </div>

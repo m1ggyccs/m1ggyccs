@@ -43,10 +43,10 @@ export default function Portfolio() {
         {/* Page Content */}
         <Hero />
         <About />
-        <Experience />
-        <Education />
         <Projects />
+        <Experience />
         <Skills />
+        <Education />
         <Contact />
         <Footer />
         <BackToTop />

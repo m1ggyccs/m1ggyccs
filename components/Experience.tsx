@@ -11,7 +11,7 @@ const fadeInUp: Variants = {
 
 export default function Experience() {
   return (
-    <motion.section id="experience" initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.2 }} variants={fadeInUp} className="py-24 md:py-28 border-b border-slate-800/50 relative z-10 scroll-mt-24 md:scroll-mt-28">
+    <motion.section id="experience" initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.2 }} variants={fadeInUp} className="bg-slate-900/50 py-24 md:py-28 border-b border-slate-800/50 relative z-10 scroll-mt-24 md:scroll-mt-28">
       <div className="max-w-6xl mx-auto px-6">
         <h3 className="text-3xl font-bold mb-12 flex items-center gap-3 text-slate-100 font-mono"><span className="text-teal-500">#</span> Professional Experience</h3>
         <div className="relative border-l border-slate-800 ml-3 md:ml-4 space-y-12">
@@ -37,10 +37,9 @@ export default function Experience() {
                 </div>
 
                 <ul className="mt-5 space-y-4 text-slate-400 leading-relaxed pl-2 md:pl-20">
-                  <li className="flex gap-3"><span className="text-teal-500 mt-1 text-lg">▹</span><span>Deliver ERP enhancements and customizations across Microsoft Dynamics 365 Business Central, Odoo, SAP Business One, and NetSuite based on client requirements.</span></li>
-                  <li className="flex gap-3"><span className="text-teal-500 mt-1 text-lg">▹</span><span>Develop and maintain Business Central solutions using AL, including page and table extensions, workflow changes, and RDLC reporting updates.</span></li>
-                  <li className="flex gap-3"><span className="text-teal-500 mt-1 text-lg">▹</span><span>Investigate technical issues involving application behavior, database integrity, connectivity, authentication, and configuration across ERP systems.</span></li>
-                  <li className="flex gap-3"><span className="text-teal-500 mt-1 text-lg">▹</span><span>Partner with functional teams and clients during implementation, testing, deployment, and support to translate business needs into working solutions.</span></li>
+                  <li className="flex gap-3"><span className="text-teal-500 mt-1 text-lg">▹</span><span>Focus on software development, shifting from day-to-day ERP tasks to building and integrating systems.</span></li>
+                  <li className="flex gap-3"><span className="text-teal-500 mt-1 text-lg">▹</span><span>Develop customizations, workflows, reports, and integrations across Business Central, Epicor Kinetic, NetSuite, Odoo, and SAP Business One.</span></li>
+                  <li className="flex gap-3"><span className="text-teal-500 mt-1 text-lg">▹</span><span>Troubleshoot application, database, connectivity, authentication, and configuration issues, working with functional teams and clients.</span></li>
                 </ul>
 
                 <div className="border-t border-slate-800/70 pt-7">

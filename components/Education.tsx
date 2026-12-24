@@ -130,11 +130,14 @@ export default function Education() {
             <span className="text-teal-500">#</span> Certifications
           </h3>
           <p className="text-slate-400 text-sm md:text-base mb-8">
-            Certifications focused on practical web engineering, data, and AI fundamentals.
+            Certifications focused on AI agent tooling, web engineering, data, and AI fundamentals.
           </p>
           
           <ul className="space-y-4">
             {[
+              { name: 'Claude Code in Action', provider: 'Anthropic', date: 'Nov 2026', credentialId: '33cd8a9f7bc1a678c47b2474bec7e565' },
+              { name: 'Claude Code 101', provider: 'Anthropic', date: 'Nov 2026', credentialId: '0156d3b84f8a1ee25c2c70bb962cf178' },
+              { name: 'Claude 101', provider: 'Anthropic', date: 'Nov 2026', credentialId: '29d9d576248a5249fd114a0077604459' },
               { name: 'AI Fundamentals', provider: 'Google', date: 'May 2026', credentialId: 'HHZ2GVIUF8G' },
               { name: 'Six Sigma White Belt', provider: 'Six Sigma', date: 'Apr 2026' },
               { name: 'Responsive Web Design', provider: 'freeCodeCamp', date: 'Feb 2026' },
@@ -147,7 +150,7 @@ export default function Education() {
                 <div>
                   <h5 className="font-bold text-slate-200">{cert.name}</h5>
                   <p className="text-sm text-slate-500 mt-0.5">{cert.provider}</p>
-                  {'credentialId' in cert && <p className="text-xs text-slate-600 mt-1">ID: {cert.credentialId}</p>}
+                  {'credentialId' in cert && <p className="text-xs text-slate-600 mt-1 break-all">ID: {cert.credentialId}</p>}
                 </div>
                 <span className="text-sm font-mono text-teal-400 bg-teal-500/10 px-3 py-1 rounded-full border border-teal-500/20">{cert.date}</span>
               </li>

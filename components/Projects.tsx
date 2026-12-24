@@ -25,7 +25,7 @@ export default function Projects() {
   const isCalendarInView = useInView(calendarRef, { once: true, margin: "200px 0px" });
 
   return (
-    <motion.section id="projects" initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.2 }} variants={fadeInUp} className="bg-slate-900/50 py-24 md:py-28 border-b border-slate-800 relative z-10 scroll-mt-24 md:scroll-mt-28">
+    <motion.section id="projects" initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.2 }} variants={fadeInUp} className="py-24 md:py-28 border-b border-slate-800 relative z-10 scroll-mt-24 md:scroll-mt-28">
       <div className="max-w-6xl mx-auto px-6">
         <div className="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-6">
           <h3 className="text-3xl font-bold flex items-center gap-3 text-slate-100 font-mono">
@@ -36,31 +36,9 @@ export default function Projects() {
           </a>
         </div>
         
-        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div className="grid md:grid-cols-2 gap-6">
           
-          {/* 1. Smart Budget Tracker */}
-          <Tilt tiltMaxAngleX={5} tiltMaxAngleY={5} scale={1.02} className="h-full">
-            <SpotlightCard className="p-6 h-full flex flex-col group transition-transform duration-300 hover:-translate-y-1">
-              <div className="flex items-center mb-4">
-                <h4 className="text-xl font-bold text-slate-100 font-mono">Smart Budget Tracker</h4>
-              </div>
-              <div className="md:hidden text-sm text-slate-300 leading-relaxed flex-grow">
-                Budget analytics tool using machine learning models for category mapping and demand forecasting.
-              </div>
-              <div className="hidden md:block text-xs text-slate-400 leading-relaxed flex-grow">
-                <p>Built a comparative forecasting engine that categorizes messy spending data and evaluates Moving Average, Holt-Winters, and LSTM models for small-scale predictive budgeting.</p>
-              </div>
-              <div className="mt-6 pt-4 border-t border-slate-700/50 flex justify-between items-center">
-                <div className="flex gap-2">
-                  <span className="text-[10px] bg-slate-900/50 border border-slate-700 px-2 py-1 rounded font-mono">Python</span>
-                  <span className="text-[10px] bg-slate-900/50 border border-slate-700 px-2 py-1 rounded font-mono">LSTM</span>
-                </div>
-                <a href="https://github.com/m1ggyccs/Smart-Budget-Tracking" target="_blank" rel="noreferrer" aria-label="Smart Budget Tracker code (opens in a new tab)" className="text-teal-400 hover:text-teal-300 text-sm font-bold focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal-400/60 focus-visible:ring-offset-2 focus-visible:ring-offset-slate-900 rounded-sm px-1">View Code</a>
-              </div>
-            </SpotlightCard>
-          </Tilt>
-
-          {/* 2. Volleyball Gesture System */}
+          {/* Volleyball Gesture System */}
           <Tilt tiltMaxAngleX={5} tiltMaxAngleY={5} scale={1.02} className="h-full">
             <SpotlightCard className="p-6 h-full flex flex-col group transition-transform duration-300 hover:-translate-y-1">
               <div className="flex items-center mb-4">
@@ -82,7 +60,7 @@ export default function Projects() {
             </SpotlightCard>
           </Tilt>
 
-          {/* 3. M1G Laundry Tracker */}
+          {/* M1G Laundry Tracker */}
           <Tilt tiltMaxAngleX={5} tiltMaxAngleY={5} scale={1.02} className="h-full">
             <SpotlightCard className="p-6 h-full flex flex-col group transition-transform duration-300 hover:-translate-y-1">
               <div className="flex items-center mb-4">
@@ -92,7 +70,7 @@ export default function Projects() {
                 Laundry operations tracker with order lifecycle monitoring and profitability visibility.
               </div>
               <div className="hidden md:block text-xs text-slate-400 leading-relaxed flex-grow">
-                <p>Designed a full-stack operations tracker with Postgres and Prisma to simplify order lifecycles, resolve backjob confusion, and surface profitability.</p>
+                <p>Designed a full-stack operations tracker with MongoDB and Prisma to simplify order lifecycles, resolve backjob confusion, and surface profitability.</p>
               </div>
               <div className="mt-6 pt-4 border-t border-slate-700/50 flex justify-between items-center">
                 <div className="flex gap-2">
@@ -100,6 +78,50 @@ export default function Projects() {
                   <span className="text-[10px] bg-slate-900/50 border border-slate-700 px-2 py-1 rounded font-mono">Prisma</span>
                 </div>
                 <a href="https://github.com/m1ggyccs/M1G-Laundry-Tracker" target="_blank" rel="noreferrer" aria-label="M1G Laundry Tracker code (opens in a new tab)" className="text-teal-400 hover:text-teal-300 text-sm font-bold focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal-400/60 focus-visible:ring-offset-2 focus-visible:ring-offset-slate-900 rounded-sm px-1">View Code</a>
+              </div>
+            </SpotlightCard>
+          </Tilt>
+
+          {/* Smart Budget Tracker */}
+          <Tilt tiltMaxAngleX={5} tiltMaxAngleY={5} scale={1.02} className="h-full">
+            <SpotlightCard className="p-6 h-full flex flex-col group transition-transform duration-300 hover:-translate-y-1">
+              <div className="flex items-center mb-4">
+                <h4 className="text-xl font-bold text-slate-100 font-mono">Smart Budget Tracker</h4>
+              </div>
+              <div className="md:hidden text-sm text-slate-300 leading-relaxed flex-grow">
+                Budget analytics tool using machine learning models for category mapping and demand forecasting.
+              </div>
+              <div className="hidden md:block text-xs text-slate-400 leading-relaxed flex-grow">
+                <p>Built a comparative forecasting engine that categorizes messy spending data and evaluates Moving Average, Holt-Winters, and LSTM models for small-scale predictive budgeting.</p>
+              </div>
+              <div className="mt-6 pt-4 border-t border-slate-700/50 flex justify-between items-center">
+                <div className="flex gap-2">
+                  <span className="text-[10px] bg-slate-900/50 border border-slate-700 px-2 py-1 rounded font-mono">Python</span>
+                  <span className="text-[10px] bg-slate-900/50 border border-slate-700 px-2 py-1 rounded font-mono">LSTM</span>
+                </div>
+                <a href="https://github.com/m1ggyccs/Smart-Budget-Tracking" target="_blank" rel="noreferrer" aria-label="Smart Budget Tracker code (opens in a new tab)" className="text-teal-400 hover:text-teal-300 text-sm font-bold focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal-400/60 focus-visible:ring-offset-2 focus-visible:ring-offset-slate-900 rounded-sm px-1">View Code</a>
+              </div>
+            </SpotlightCard>
+          </Tilt>
+
+          {/* AV Robot Distance Detection */}
+          <Tilt tiltMaxAngleX={5} tiltMaxAngleY={5} scale={1.02} className="h-full">
+            <SpotlightCard className="p-6 h-full flex flex-col group transition-transform duration-300 hover:-translate-y-1">
+              <div className="flex items-center mb-4">
+                <h4 className="text-xl font-bold text-slate-100 font-mono">AV Robot Distance Detection</h4>
+              </div>
+              <div className="md:hidden text-sm text-slate-300 leading-relaxed flex-grow">
+                Real-time monocular distance estimation for an autonomous vehicle prototype.
+              </div>
+              <div className="hidden md:block text-xs text-slate-400 leading-relaxed flex-grow">
+                <p>Developed a monocular distance-estimation system using object detection, depth estimation, ground-plane metricization, and Kalman filtering.</p>
+              </div>
+              <div className="mt-6 pt-4 border-t border-slate-700/50 flex justify-between items-center">
+                <div className="flex gap-2">
+                  <span className="text-[10px] bg-slate-900/50 border border-slate-700 px-2 py-1 rounded font-mono">YOLOv8n</span>
+                  <span className="text-[10px] bg-slate-900/50 border border-slate-700 px-2 py-1 rounded font-mono">MiDaS</span>
+                </div>
+                <a href="https://github.com/cjricafrente/AV-Robots-Distance_Detection" target="_blank" rel="noreferrer" aria-label="AV Robot Distance Detection code (opens in a new tab)" className="text-teal-400 hover:text-teal-300 text-sm font-bold focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal-400/60 focus-visible:ring-offset-2 focus-visible:ring-offset-slate-900 rounded-sm px-1">View Code</a>
               </div>
             </SpotlightCard>
           </Tilt>

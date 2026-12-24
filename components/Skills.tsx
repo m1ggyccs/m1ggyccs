@@ -11,7 +11,7 @@ const fadeInUp: Variants = {
 
 type Skill = {
   name: string;
-  iconSrc: string;
+  iconSrc?: string;
 };
 
 const skillGroups: { title: string; skills: Skill[] }[] = [
@@ -20,45 +20,59 @@ const skillGroups: { title: string; skills: Skill[] }[] = [
     skills: [
       { name: "TypeScript", iconSrc: "/logo/typescript.svg" },
       { name: "JavaScript", iconSrc: "/logo/javascript.svg" },
+      { name: "Python", iconSrc: "/logo/python.svg" },
       { name: "Java", iconSrc: "/logo/java.svg" },
       { name: "C++", iconSrc: "/logo/c++.svg" },
-      { name: "Python", iconSrc: "/logo/python.svg" },
       { name: "SQL", iconSrc: "/logo/sql.svg" },
       { name: "AL", iconSrc: "/logo/AL.svg" },
+      { name: "PHP" },
     ],
   },
   {
-    title: "Frameworks & Web",
+    title: "Development",
     skills: [
       { name: "React", iconSrc: "/logo/react.svg" },
       { name: "Next.js", iconSrc: "/logo/nextjs.svg" },
       { name: "Node.js", iconSrc: "/logo/nodejs.svg" },
       { name: "Express", iconSrc: "/logo/express.svg" },
       { name: ".NET", iconSrc: "/logo/dotnet.svg" },
+      { name: "REST APIs" },
     ],
   },
   {
-    title: "Platforms & Tools",
+    title: "Integrations & ERP",
     skills: [
+      { name: "Microsoft 365" },
+      { name: "Epicor Kinetic" },
+      { name: "Power Automate" },
+      { name: "Power Apps" },
       { name: "Business Central", iconSrc: "/logo/businesscentral.svg" },
-      { name: "SAP B1", iconSrc: "/logo/sap.svg" },
-      { name: "MS-SQL", iconSrc: "/logo/ms-sql.svg" },
-      { name: "MongoDB", iconSrc: "/logo/mongodb.svg" },
-      { name: "Azure", iconSrc: "/logo/azure.svg" },
       { name: "NetSuite", iconSrc: "/logo/netsuite.svg" },
       { name: "Odoo", iconSrc: "/logo/odoo.svg" },
+      { name: "SAP B1", iconSrc: "/logo/sap.svg" },
+    ],
+  },
+  {
+    title: "Data & Tools",
+    skills: [
+      { name: "MS-SQL", iconSrc: "/logo/ms-sql.svg" },
+      { name: "PostgreSQL" },
+      { name: "MongoDB", iconSrc: "/logo/mongodb.svg" },
+      { name: "Azure", iconSrc: "/logo/azure.svg" },
       { name: "GitHub", iconSrc: "/logo/github.svg" },
+      { name: "Claude Code" },
     ],
   },
 ];
 
 const competencies = [
-  "ERP Systems & Customization",
   "Full-Stack Web Development",
-  "Software Development Practices",
+  "System Integrations",
+  "ERP Development & Customization",
   "System Troubleshooting & Debugging",
   "Database & Data Handling",
   "Applied Machine Learning",
+  "AI-Assisted Development",
 ];
 
 const groupDecor = [
@@ -76,6 +90,11 @@ const groupDecor = [
       "M5 12h14M5 12a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v4a2 2 0 01-2 2M5 12a2 2 0 00-2 2v4a2 2 0 002 2h14a2 2 0 002-2v-4a2 2 0 00-2-2m-2-4h.01M17 16h.01",
     accent: "bg-teal-500/30",
   },
+  {
+    iconPath:
+      "M4 7c0-2.21 3.582-4 8-4s8 1.79 8 4-3.582 4-8 4-8-1.79-8-4zm0 0v10c0 2.21 3.582 4 8 4s8-1.79 8-4V7M4 12c0 2.21 3.582 4 8 4s8-1.79 8-4",
+    accent: "bg-teal-500/30",
+  },
 ];
 
 const SkillItem = React.memo(function SkillItem({
@@ -91,16 +110,22 @@ const SkillItem = React.memo(function SkillItem({
         isOddLast ? "col-span-2 justify-self-center w-[calc((100%-1rem)/2)]" : ""
       }`}
     >
-      <Image
-        src={skill.iconSrc}
-        alt={skill.name}
-        width={32}
-        height={32}
-        sizes="32px"
-        unoptimized
-        loading="lazy"
-        className="w-8 h-8"
-      />
+      {skill.iconSrc ? (
+        <Image
+          src={skill.iconSrc}
+          alt={skill.name}
+          width={32}
+          height={32}
+          sizes="32px"
+          unoptimized
+          loading="lazy"
+          className="w-8 h-8"
+        />
+      ) : (
+        <span aria-hidden="true" className="w-8 h-8 flex items-center justify-center rounded-lg border border-teal-500/30 text-teal-400 text-xs font-bold font-mono">
+          {skill.name.slice(0, 2).toUpperCase()}
+        </span>
+      )}
       <span className="text-sm font-semibold text-slate-300 font-mono">{skill.name}</span>
     </div>
   );
@@ -111,7 +136,7 @@ export default function Skills() {
     <motion.section id="skills" initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.2 }} variants={fadeInUp} className="py-24 md:py-28 relative z-10 border-b border-slate-800/50 scroll-mt-24 md:scroll-mt-28">
       <div className="max-w-7xl mx-auto px-6">
         <h3 className="text-3xl md:text-4xl font-bold mb-16 text-center text-slate-100 font-mono">Technical Stack</h3>
-        <div className="grid md:grid-cols-3 gap-0 divide-y md:divide-y-0 md:divide-x divide-slate-700/50 bg-slate-900/70 rounded-3xl border border-slate-700/50 shadow-2xl overflow-hidden mb-12">
+        <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-0 divide-y lg:divide-y-0 lg:divide-x divide-slate-700/50 bg-slate-900/70 rounded-3xl border border-slate-700/50 shadow-2xl overflow-hidden mb-12">
           {skillGroups.map((group, groupIdx) => (
             <div
               key={group.title}

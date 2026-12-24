@@ -30,7 +30,8 @@ export default function Contact() {
       return;
     }
 
-    const formData = new FormData(e.currentTarget);
+    const form = e.currentTarget;
+    const formData = new FormData(form);
     formData.append("access_key", web3formsKey);
 
     try {
@@ -48,7 +49,7 @@ export default function Contact() {
         setIsSuccess(true);
         setErrorMessage(null);
         setSuccessMessage("Thanks for reaching out — I’ll get back to you as soon as I can.");
-        e.currentTarget.reset();
+        form.reset();
         setTimeout(() => {
           setIsSuccess(false);
           setSuccessMessage(null);
