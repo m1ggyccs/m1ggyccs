@@ -11,7 +11,7 @@ const fadeInUp: Variants = {
 
 type Skill = {
   name: string;
-  iconSrc?: string;
+  iconSrc: string;
 };
 
 const skillGroups: { title: string; skills: Skill[] }[] = [
@@ -25,7 +25,7 @@ const skillGroups: { title: string; skills: Skill[] }[] = [
       { name: "C++", iconSrc: "/logo/c++.svg" },
       { name: "SQL", iconSrc: "/logo/sql.svg" },
       { name: "AL", iconSrc: "/logo/AL.svg" },
-      { name: "PHP" },
+      { name: "PHP", iconSrc: "/logo/php.svg" },
     ],
   },
   {
@@ -33,24 +33,24 @@ const skillGroups: { title: string; skills: Skill[] }[] = [
     skills: [
       { name: "React", iconSrc: "/logo/react.svg" },
       { name: "Next.js", iconSrc: "/logo/nextjs.svg" },
-      { name: "Tailwind CSS" },
-      { name: "Framer Motion" },
+      { name: "Tailwind CSS", iconSrc: "/logo/tailwind.svg" },
+      { name: "Framer Motion", iconSrc: "/logo/framer-motion.svg" },
       { name: "Node.js", iconSrc: "/logo/nodejs.svg" },
       { name: "Express", iconSrc: "/logo/express.svg" },
-      { name: "REST APIs" },
-      { name: "Full-Stack Development" },
+      { name: "REST APIs", iconSrc: "/logo/rest-api.svg" },
+      { name: "Full-Stack Development", iconSrc: "/logo/fullstack.svg" },
     ],
   },
   {
     title: "Integrations & ERP",
     skills: [
-      { name: "Microsoft 365" },
-      { name: "Microsoft Teams" },
-      { name: "Epicor Kinetic" },
-      { name: "Power Automate" },
-      { name: "Power Apps" },
-      { name: "Teams Approvals" },
-      { name: "Kinetic REST API" },
+      { name: "Microsoft 365", iconSrc: "/logo/m365.svg" },
+      { name: "Microsoft Teams", iconSrc: "/logo/teams.svg" },
+      { name: "Epicor Kinetic", iconSrc: "/logo/epicor.svg" },
+      { name: "Power Automate", iconSrc: "/logo/power-automate.svg" },
+      { name: "Power Apps", iconSrc: "/logo/power-apps.svg" },
+      { name: "Teams Approvals", iconSrc: "/logo/teams-approvals.svg" },
+      { name: "Kinetic REST API", iconSrc: "/logo/kinetic-api.svg" },
       { name: "Business Central", iconSrc: "/logo/businesscentral.svg" },
       { name: "NetSuite", iconSrc: "/logo/netsuite.svg" },
       { name: "Odoo Online", iconSrc: "/logo/odoo.svg" },
@@ -62,17 +62,17 @@ const skillGroups: { title: string; skills: Skill[] }[] = [
     title: "Data & Tools",
     skills: [
       { name: "MS-SQL", iconSrc: "/logo/ms-sql.svg" },
-      { name: "PostgreSQL" },
+      { name: "PostgreSQL", iconSrc: "/logo/postgresql.svg" },
       { name: "MongoDB", iconSrc: "/logo/mongodb.svg" },
-      { name: "Prisma" },
-      { name: "Git" },
+      { name: "Prisma", iconSrc: "/logo/prisma.svg" },
+      { name: "Git", iconSrc: "/logo/git.svg" },
       { name: "GitHub", iconSrc: "/logo/github.svg" },
-      { name: "RDLC" },
-      { name: "Report Builder" },
-      { name: "VS Code" },
-      { name: "Vercel" },
-      { name: "Claude Code" },
-      { name: "Claude Skills" },
+      { name: "RDLC", iconSrc: "/logo/rdlc.svg" },
+      { name: "Report Builder", iconSrc: "/logo/report-builder.svg" },
+      { name: "VS Code", iconSrc: "/logo/vscode.svg" },
+      { name: "Vercel", iconSrc: "/logo/vercel.svg" },
+      { name: "Claude Code", iconSrc: "/logo/claude-code.svg" },
+      { name: "Claude Skills", iconSrc: "/logo/claude-skills.svg" },
     ],
   },
 ];
@@ -122,22 +122,16 @@ const SkillItem = React.memo(function SkillItem({
         isOddLast ? "col-span-2 justify-self-center w-[calc((100%-1rem)/2)]" : ""
       }`}
     >
-      {skill.iconSrc ? (
-        <Image
-          src={skill.iconSrc}
-          alt={skill.name}
-          width={32}
-          height={32}
-          sizes="32px"
-          unoptimized
-          loading="lazy"
-          className="w-8 h-8"
-        />
-      ) : (
-        <span aria-hidden="true" className="w-8 h-8 flex items-center justify-center rounded-lg border border-teal-500/30 text-teal-400 text-xs font-bold font-mono">
-          {skill.name.slice(0, 2).toUpperCase()}
-        </span>
-      )}
+      <Image
+        src={skill.iconSrc}
+        alt={skill.name}
+        width={32}
+        height={32}
+        sizes="32px"
+        unoptimized
+        loading="lazy"
+        className="w-8 h-8"
+      />
       <span className="text-sm font-semibold text-slate-300 font-mono">{skill.name}</span>
     </div>
   );
