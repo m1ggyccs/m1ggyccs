@@ -25,7 +25,7 @@ export default function About() {
               <li className="flex items-start gap-4"><span className="text-teal-500 mt-1 shrink-0">▹</span><span><strong className="text-slate-200">Full-Stack Development:</strong> Build applications with React, Next.js, Node.js, Express, SQL, and MongoDB.</span></li>
               <li className="flex items-start gap-4"><span className="text-teal-500 mt-1 shrink-0">▹</span><span><strong className="text-slate-200">Systems Integration:</strong> Connect business platforms and automate workflows between them.</span></li>
               <li className="flex items-start gap-4"><span className="text-teal-500 mt-1 shrink-0">▹</span><span><strong className="text-slate-200">ERP Development:</strong> Develop and support solutions on Microsoft Dynamics 365 Business Central, Epicor Kinetic, Oracle NetSuite, Odoo, and SAP Business One.</span></li>
-              <li className="flex items-start gap-4"><span className="text-teal-500 mt-1 shrink-0">▹</span><span><strong className="text-slate-200">AI &amp; Agentic Tooling:</strong> Python computer vision projects, and Anthropic-certified in Claude and Claude Code.</span></li>
+              <li className="flex items-start gap-4"><span className="text-teal-500 mt-1 shrink-0">▹</span><span><strong className="text-slate-200">AI &amp; Computer Vision:</strong> Python computer vision projects, and Anthropic-certified in Claude and Claude Code.</span></li>
             </ul>
           </div>
         </div>

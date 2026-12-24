@@ -53,11 +53,15 @@ export default function Education() {
                 </p>
                 <p className="flex items-start gap-3">
                   <span className="text-teal-500 mt-0.5 shrink-0">▹</span>
-                  <span>AWS Cloud Club TIP (2026)</span>
+                  <span>AWS Cloud Club TIP, Member</span>
                 </p>
                 <p className="flex items-start gap-3">
                   <span className="text-teal-500 mt-0.5 shrink-0">▹</span>
-                  <span>Open Source (2024)</span>
+                  <span>Open Source TIP Manila, Member</span>
+                </p>
+                <p className="flex items-start gap-3">
+                  <span className="text-teal-500 mt-0.5 shrink-0">▹</span>
+                  <span>Project Manager in academic and AI-driven research projects</span>
                 </p>
                 
                 <div className="pt-6 mt-4 border-t border-slate-800/50">
@@ -80,10 +84,10 @@ export default function Education() {
                   <Image src="/iacademy-logo.png" alt="iACADEMY Logo" width={56} height={56} sizes="56px" className="w-full h-full object-contain" />
                 </div>
                 <div>
-                  <h4 className="text-xl font-bold text-slate-100 leading-tight mb-1">Senior High School - Software Development</h4>
+                  <h4 className="text-xl font-bold text-slate-100 leading-tight mb-1">Software Development Track</h4>
                   <p className="text-md text-teal-400 font-medium">
                     <a href="https://iacademy.edu.ph/" target="_blank" rel="noreferrer" aria-label="iACADEMY website (opens in a new tab)" className="hover:text-teal-300 hover:underline transition-all">
-                      iACADEMY
+                      iACADEMY Inc., Makati
                     </a>
                   </p>
                 </div>
@@ -92,7 +96,7 @@ export default function Education() {
               <div className="space-y-4 text-slate-400 pl-2">
                 <p className="flex items-center gap-3">
                   <svg className="w-5 h-5 text-slate-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"></path></svg>
-                  <span>2019 - 2021</span>
+                  <span>May 2021</span>
                 </p>
                 <p className="flex items-start gap-3">
                   <svg className="w-5 h-5 text-slate-500 mt-0.5 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
@@ -139,12 +143,12 @@ export default function Education() {
               { name: 'Claude Code 101', provider: 'Anthropic', date: 'Nov 2026', credentialId: '0156d3b84f8a1ee25c2c70bb962cf178' },
               { name: 'Claude 101', provider: 'Anthropic', date: 'Nov 2026', credentialId: '29d9d576248a5249fd114a0077604459' },
               { name: 'AI Fundamentals', provider: 'Google', date: 'May 2026', credentialId: 'HHZ2GVIUF8G' },
-              { name: 'Six Sigma White Belt', provider: 'Six Sigma', date: 'Apr 2026' },
+              { name: 'Six Sigma White Belt', provider: 'The Council for Six Sigma Certification', date: 'Apr 2026' },
               { name: 'Responsive Web Design', provider: 'freeCodeCamp', date: 'Feb 2026' },
               { name: 'Python Data Associate', provider: 'DataCamp', date: 'Sep 2025' },
               { name: 'Microsoft Azure AI Fundamentals', provider: 'TESDA', date: 'Jun 2025' },
               { name: 'Web Development Fundamentals', provider: 'IBM', date: 'Jun 2025' },
-              { name: 'Business Analysis & Process Mgmt.', provider: 'Coursera', date: 'Jun 2025' },
+              { name: 'Business Analysis & Process Management', provider: 'Coursera', date: 'Jun 2025' },
             ].map((cert) => (
               <li key={cert.name} className="bg-slate-900/40 p-5 rounded-xl border border-slate-800 flex justify-between items-center hover:border-slate-700 hover:bg-slate-800/40 transition-all shadow-md">
                 <div>

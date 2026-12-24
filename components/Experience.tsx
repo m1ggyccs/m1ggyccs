@@ -51,10 +51,14 @@ export default function Experience() {
                     <div className="inline-flex items-center px-4 py-1.5 rounded-full bg-slate-800/80 text-slate-400 text-sm border border-slate-700 whitespace-nowrap font-mono">January 2026 – April 2026</div>
                   </div>
 
+                  <p className="mt-5 text-slate-400 leading-relaxed pl-2 md:pl-20">During my internship, I supported ERP development, customization, reporting, testing, and troubleshooting activities. I worked mainly with Microsoft Dynamics 365 Business Central and SAP Business One, assisting with development, reports, database investigation, and client issue resolution.</p>
+
                   <ul className="mt-5 space-y-4 text-slate-400 leading-relaxed pl-2 md:pl-20">
-                    <li className="flex gap-3"><span className="text-teal-500 mt-1 text-lg">▹</span><span>Supported Business Central development and customization work, including AL changes, report updates, and troubleshooting tasks.</span></li>
-                    <li className="flex gap-3"><span className="text-teal-500 mt-1 text-lg">▹</span><span>Assisted with SAP Business One and ERP issue resolution by validating data, reviewing system behavior, and supporting implementation activities.</span></li>
-                    <li className="flex gap-3"><span className="text-teal-500 mt-1 text-lg">▹</span><span>Helped with database investigation and technical validation to identify root causes and support client-facing issue resolution.</span></li>
+                    <li className="flex gap-3"><span className="text-teal-500 mt-1 text-lg">▹</span><span>Assisted with AL development and Business Central customizations.</span></li>
+                    <li className="flex gap-3"><span className="text-teal-500 mt-1 text-lg">▹</span><span>Supported RDLC report development and modifications.</span></li>
+                    <li className="flex gap-3"><span className="text-teal-500 mt-1 text-lg">▹</span><span>Assisted with database investigation and technical troubleshooting.</span></li>
+                    <li className="flex gap-3"><span className="text-teal-500 mt-1 text-lg">▹</span><span>Supported testing and issue resolution for ERP implementations.</span></li>
+                    <li className="flex gap-3"><span className="text-teal-500 mt-1 text-lg">▹</span><span>Worked with technical and functional consultants throughout implementation and support activities.</span></li>
                   </ul>
                 </div>
               </div>
