@@ -33,6 +33,8 @@ const skillGroups: { title: string; skills: Skill[] }[] = [
     skills: [
       { name: "React", iconSrc: "/logo/react.svg" },
       { name: "Next.js", iconSrc: "/logo/nextjs.svg" },
+      { name: "Tailwind CSS" },
+      { name: "Framer Motion" },
       { name: "Node.js", iconSrc: "/logo/nodejs.svg" },
       { name: "Express", iconSrc: "/logo/express.svg" },
       { name: ".NET", iconSrc: "/logo/dotnet.svg" },
@@ -46,6 +48,8 @@ const skillGroups: { title: string; skills: Skill[] }[] = [
       { name: "Epicor Kinetic" },
       { name: "Power Automate" },
       { name: "Power Apps" },
+      { name: "Teams Approvals" },
+      { name: "Kinetic REST API" },
       { name: "Business Central", iconSrc: "/logo/businesscentral.svg" },
       { name: "NetSuite", iconSrc: "/logo/netsuite.svg" },
       { name: "Odoo", iconSrc: "/logo/odoo.svg" },
@@ -60,7 +64,9 @@ const skillGroups: { title: string; skills: Skill[] }[] = [
       { name: "MongoDB", iconSrc: "/logo/mongodb.svg" },
       { name: "Azure", iconSrc: "/logo/azure.svg" },
       { name: "GitHub", iconSrc: "/logo/github.svg" },
+      { name: "Vercel" },
       { name: "Claude Code" },
+      { name: "Claude Skills" },
     ],
   },
 ];

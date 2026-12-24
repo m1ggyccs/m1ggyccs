@@ -65,15 +65,15 @@ During my internship, I supported ERP development, customization, reporting, tes
 
 ### Development
 
-`React` · `Next.js` · `Node.js` · `Express` · `REST APIs` · `Full-Stack Development`
+`React` · `Next.js` · `Tailwind CSS` · `Framer Motion` · `Node.js` · `Express` · `REST APIs` · `Full-Stack Development`
 
-### ERP
+### ERP & Integrations
 
-`Microsoft Dynamics 365 Business Central` · `Odoo Online` · `Odoo.sh` · `SAP Business One` · `Oracle NetSuite` · `Epicor Kinetic` · `Microsoft 365` · `Power Automate` · `Power Apps`
+`Microsoft Dynamics 365 Business Central` · `Odoo Online` · `Odoo.sh` · `SAP Business One` · `Oracle NetSuite` · `Epicor Kinetic` · `Microsoft 365` · `Power Automate` · `Power Apps` · `Microsoft Teams` · `Teams Approvals` · `Kinetic REST API`
 
 ### Databases & Tools
 
-`Microsoft SQL Server` · `PostgreSQL` · `MongoDB` · `Prisma` · `Git` · `GitHub` · `RDLC` · `Report Builder` · `VS Code` · `Claude Code`
+`Microsoft SQL Server` · `PostgreSQL` · `MongoDB` · `Prisma` · `Git` · `GitHub` · `RDLC` · `Report Builder` · `VS Code` · `Vercel` · `Claude Code` · `Claude Skills`
 
 ---
 
